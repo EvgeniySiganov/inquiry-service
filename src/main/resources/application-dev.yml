@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: inquiry-service
+  datasource:
+    url: jdbc:postgresql://localhost:15432/inquiry
+    username: admin
+    password: admin
+    driver-class-name: org.postgresql.Driver
+  kafka:
+    bootstrap-servers: localhost:9092
+swagger:
+  info:
+    title: "API Inquiry service"
+    description: "Part of CRM (customer relationship management) system for working with inquiries"
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+customer-service:
+  url: https://localhost:8443
